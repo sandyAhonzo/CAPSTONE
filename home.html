@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADJAA | Home</title>
+    <link rel="stylesheet" href="home.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="nav">
+    <div class="nav-logo">
+        <p>ADJAA.</p>
+    </div>
+    <div class="nav-right">
+        <div class="nav-menu">
+            <ul>
+                <li><a href="home.html" class="link active">HOME</a></li>
+                <li><a href="Dowry-G.html" class="link">DOWRY-GUIDE</a></li>
+                <li><a href="Wedding-planner.html" class="link">WEDDING-PLANNER</a></li>
+            </ul>
+        </div>
+        <div class="nav-button">
+            <button class="btn" id="LoginBtn">Sign In</button>
+            <button class="btn" id="registerBtn">Sign Up</button>
+        </div>
+        <div class="nav-menu-btn">
+            <i class='bx bx-menu'></i>
+        </div>
+    </div>
+</nav>
+
+<!-- Wrapper for Home Sections -->
+<div class="wrapper">
+
+    <!-- Section 1: Welcome Message -->
+    <section class="home-section welcome">
+        <h1 id="typing-text"></h1>
+        <p>Our mission is to simplify the wedding journey — from cultural dowry planning to unforgettable celebrations — with elegance, tradition, and love at heart.</p>       
+    </section>
+
+    <!-- Section 2: Our Offer -->
+    <section class="home-section offers">
+        <h2>Our Offer</h2>
+        <div class="offer-cards">
+            <div class="offer-card">
+                <i class='bx bx-gift'></i>
+                <h3>Dowry Guide</h3>
+                <p>Navigate cultural traditions with ease. Our guide ensures you fulfill every step with grace and understanding.</p>
+            </div>
+            <div class="offer-card">
+                <i class='bx bx-calendar-heart'></i>
+                <h3>Wedding Planner</h3>
+                <p>From timelines to decor, our tools help you organize your big day stress-free and beautifully.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Testimonials -->
+    <section class="home-section testimonials">
+        <h2>What Our Users Say</h2>
+        <div class="testimonial-cards">
+            <div class="testimonial-card">
+                <p>"ADJA made everything so simple. I felt supported from start to finish."</p>
+                <div class="stars">
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star-half'></i>
+                </div>
+                <h4>- Amina</h4>
+            </div>
+            <div class="testimonial-card">
+                <p>"I loved the dowry guide. So clear and respectful of our traditions."</p>
+                <div class="stars">
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                </div>
+                <h4>- Fatima</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Partners -->
+    <section class="home-section partners">
+        <h2>Our Partners</h2>
+        <div class="partner-logos">
+            <!-- Add your image logos here -->
+            <img src="Assets/partner1.png" alt="Partner 1">
+            <img src="Assets/partner2.png" alt="Partner 2">
+            <img src="Assets/partner3.png" alt="Partner 3">
+            <img src="Assets/partner4.png" alt="Partner 4">
+        </div>
+    </section>
+
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-logo">
+            <p>ADJA.</p>
+        </div>
+        <div class="footer-download">
+            <p>Download App:</p>
+            <a href="#"><i class='bx bxl-android'></i></a>
+            <a href="#"><i class='bx bxl-apple'></i></a>
+        </div>
+        <div class="footer-social">
+            <p>Follow Us:</p>
+            <a href="#"><i class='bx bxl-facebook'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-twitter'></i></a>
+            <a href="#"><i class='bx bxl-whatsapp'></i></a>
+            <a href="#"><i class='bx bxl-linkedin'></i></a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 ADJAA. All rights reserved.</p>
+    </div>
+</footer>
+<script type="module" src="firebase-config.js"></script>
+<script type="module" src="home.js"></script>
+
+</body>
+</html>

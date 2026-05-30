@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dowry Guide</title>
+  <link rel="stylesheet" href="D-G.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-logo">ADJAA</div>
+    <div class="nav-menu">
+      <ul>
+        <li><a href="index.html" class="link">Home</a></li>
+        <li><a href="dowry-guide.html" class="link active">Dowry Guide</a></li>
+        <li><a href="wedding-planner.html" class="link">Wedding Planner</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+
+
+
+  <!-- Section 1: Introduction with Image Slider -->
+  
+  <section class="intro-section">
+    <div class="intro-container">
+        <div class="intro-text">
+            <h2>Dowry-Guide</h2>
+            <p>Welcome to ADJAA’s Dowry Guide — your cultural compass for honoring tradition with clarity and care. Here, you’ll find curated lists of dowry items required by each ethnic group and subgroup, helping you.confidently navigate your heritage and plan your ceremony with authenticity.</p>
+        </div>
+        <div class="intro-slider">
+            <div class="slideshow-container">
+                <!-- Slide 1 -->
+                <div class="slide fade">
+                    <img src="assets/dote.jpeg" alt="dote Image 1">
+                </div>
+                <!-- Slide 2 -->
+                <div class="slide fade">
+                    <img src="assets/dote-person.jpeg" alt="dote Image 2">
+                </div>
+                <!-- Slide 3 -->
+                <div class="slide fade">
+                    <img src="assets/wed1.png" alt="dote Image 3">
+                </div>
+                <!-- Slide 4 -->
+                <div class="slide fade">
+                    <img src="assets/gateau.jpg" alt="Wedding Image 4">
+                </div>
+                <!-- Slide 5 -->
+                <div class="slide fade">
+                    <img src="assets/planner.jpeg" alt="Wedding Image 5">
+                </div>
+                <!-- Slide 6 -->
+                <div class="slide fade">
+                    <img src="assets/event.jpeg" alt="Wedding Image 6">
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+  <!-- Ethnicity and Subgroup Selection Section -->
+  <section class="wrapper home-section">
+
+    <div class="dowry-section">
+      <h2>Select Ethnicity and Subgroup</h2>
+
+      <!-- Dropdown for ethnicity selection -->
+      <select id="ethnicity-select">
+        <option value="">Select Ethnicity</option>
+        <option value="AKAN">AKAN</option>
+        <option value="KROU">KROU</option>
+        <option value="GOUR">GOUR</option>
+        <option value="MANDE">MANDE</option>
+      </select>
+
+      <!-- Dropdown for subgroup selection -->
+      <select id="subgroup-select">
+        <option value="">Select Subgroup</option>
+      </select>
+
+      <!-- List to display required items -->
+      <ul id="items-list"></ul>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo"><p>ADJAA</p></div>
+      <div class="footer-bottom">&copy; 2025 ADJAA. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script type="module" src="firebase-config.js"></script>
+  <script >
+    
+  let slideIndex = 0;
+  showSlides();
+
+  function showSlides() {
+    let slides = document.getElementsByClassName("slide");
+    for (let i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";  
+    }
+    slideIndex++;
+    if (slideIndex > slides.length) { slideIndex = 1; }    
+    slides[slideIndex - 1].style.display = "block";  
+    setTimeout(showSlides, 3000); // Change image every 3 seconds
+  }
+</script>
+  
+</body>
+</html>

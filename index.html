@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <title>ADJAA | Login & Registration</title>
+</head>
+<body>
+    <div class="wrapper">
+        <!-- ---------- Navbar ---------- -->
+        <nav class="nav">
+            <!-- Left: Logo -->
+            <div class="nav-menu-btn">
+                <i class="bx bx-menu"></i>
+            </div>
+            <div class="nav-logo">
+                <p>ADJAA.</p>
+            </div>
+
+            <!-- Right: Menu + Buttons -->
+            <div class="nav-right">
+                <div class="nav-menu">
+                    <ul>
+                        <li><a href="home.html" class="link active">HOME</a></li>
+                        <li><a href="Dowry-G.html" class="link">DOWRY-GUIDE</a></li>
+                        <li><a href="Wedding-planner.html" class="link">WEDDING-PLANNER</a></li>
+                    </ul>
+                </div>
+                <div class="nav-button">
+                    <button class="btn" id="LoginBtn">Sign In</button>
+                    <button class="btn" id="registerBtn">Sign Up</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- ---------- Form box ---------- -->
+        <div class="form-box">
+            <!-- Registration Form -->
+            <div class="register-container" id="register">
+                <div class="top">
+                    <span>Have an account? <a href="#" onclick="login()">Login</a></span>
+                    <header>Sign Up</header>
+                </div>
+
+                <div class="two-form">
+                    <div class="input-box">
+                        <input type="text" class="input-field" placeholder="Firstname">
+                        <i class="bx bx-user"></i>
+                    </div>
+                    <div class="input-box">
+                        <input type="text" class="input-field" placeholder="Lastname">
+                        <i class="bx bx-user"></i>
+                    </div>
+                </div>
+
+                <div class="input-box">
+                    <input type="text" class="input-field" placeholder="Email">
+                    <i class="bx bx-envelope"></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" class="input-field" placeholder="Password">
+                    <i class="bx bx-lock-alt"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ---------- Footer ---------- -->
+<footer class="footer">
+    <div class="footer-content">
+        <!-- Left: Logo -->
+        <div class="footer-logo">
+            <p>ADJAA.</p>
+        </div>
+
+        <!-- Center: Download App -->
+        <div class="footer-download">
+            <p>Download App:</p>
+            <a href="#"><i class='bx bxl-android'></i></a>
+            <a href="#"><i class='bx bxl-apple'></i></a>
+        </div>
+
+        <!-- Right: Follow Us -->
+        <div class="footer-social">
+            <p>Follow Us:</p>
+            <a href="#"><i class='bx bxl-facebook'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-twitter'></i></a>
+            <a href="#"><i class='bx bxl-whatsapp'></i></a>
+            <a href="#"><i class='bx bxl-linkedin'></i></a>
+        </div>
+    </div>
+
+    <!-- Bottom: Copyright -->
+    <div class="footer-bottom">
+        <p>&copy; 2025 ADJAA. All rights reserved.</p>
+    </div>
+</footer>
+     <script type="module" src="firebase-config.js"></script>
+</body>
+</html>
+

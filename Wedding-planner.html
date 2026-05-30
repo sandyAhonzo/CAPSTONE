@@ -1,0 +1,176 @@
+<<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wedding.Planner </title>
+  <link rel="stylesheet" href="W-P.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="icon" href="assets/favicon1.ico" type="image/x-icon">
+</head>
+<body>
+ <!-- Header -->
+
+  <div class="header">
+   <div class="container">
+      <div class="logo-text">
+          ADJAA
+          <p class="tagline">Dowry-Wedding-Event</p>
+        </div>
+      <nav class="main-nav">
+          <ul>
+              <li><a href="home.html"><i class="fa fa-home"></i>Home</a></li>
+              <li><a href="services.html"><i class="fa fa-cogs"></i>Services</a></li>
+              <li><a href="contact.html"><i class="fa fa-phone"></i>Contact</a></li>
+          </ul>
+      </nav>
+  </div>
+ </div>
+
+ <!---------->
+ <div class="services-container">
+  <section class="planner-budget">
+    <div class="container">
+      <h2>Wedding Budget Planning</h2>
+      <p>Fill in your actual budget for each category and get an automatic summary of your total wedding budget.</p>
+
+      <form id="budget-form">
+        <div class="budget-table">
+          <div class="budget-row header">
+            <div>Category</div>
+            <div>Min budget</div>
+            <div>Max Budget</div>
+            <div>Actual Budge</div>
+          </div>
+
+          <!-- Example Entry -->
+          <div class="budget-row">
+            <div>💍  Wedding Ring</div>
+            <div>50000</div>
+            <div>150000</div>
+            <div><input type="number" name="real[]" placeholder="Entrez..." /></div>
+          </div>
+
+          <div class="budget-row">
+            <div>👗 Bride's Dress</div>
+            <div>150000</div>
+            <div>3500000</div>
+            <div><input type="number" name="real[]" /></div>
+          </div>
+
+          <div class="budget-row">
+            <div>✨ Dress Accessories (Gloves, Tiaras, Jewelry...)</div>
+            <div>50000</div>
+            <div>150000</div>
+            <div><input type="number" name="real[]" /></div>
+          </div>
+
+          <!-- Add the rest the same way... -->
+          <!-- ... -->
+
+        </div>
+
+        <div class="budget-summary">
+          <button type="button" onclick="calculateBudget()">Calculate</button>
+          <p><strong>Total Min:</strong> <span id="total-min">0</span> FCFA</p>
+          <p><strong>Total Max:</strong> <span id="total-max">0</span> FCFA</p>
+          <p><strong>Total Actual:</strong> <span id="total-real">0</span> FCFA</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="todo-section">
+    <h2>Wedding To-Do List</h2>
+    <div class="todo-container">
+      <div class="todo-category">
+        <h3>12+ Months Before</h3>
+        <ul>
+          <li><input type="checkbox"> Announce your engagement</li>
+          <li><input type="checkbox"> Choose a wedding date</li>
+          <li><input type="checkbox"> Create a wedding website</li>
+          <li><input type="checkbox"> Set your wedding budget</li>
+          <li><input type="checkbox"> Book a wedding planner</li>
+        </ul>
+      </div>
+      <div class="todo-category">
+        <h3>8–11 Months Before</h3>
+        <ul>
+          <li><input type="checkbox"> Choose ceremony & reception venues</li>
+          <li><input type="checkbox"> Hire photographer/videographer</li>
+          <li><input type="checkbox"> Shop for wedding dress</li>
+          <li><input type="checkbox"> Send save-the-dates</li>
+          <li><input type="checkbox"> Book your officiant</li>
+        </ul>
+      </div>
+      <div class="todo-category">
+        <h3>4–7 Months Before</h3>
+        <ul>
+          <li><input type="checkbox"> Order invitations & thank-you cards</li>
+          <li><input type="checkbox"> Book caterer, DJ/band</li>
+          <li><input type="checkbox"> Arrange transportation</li>
+          <li><input type="checkbox"> Finalize guest list</li>
+          <li><input type="checkbox"> Shop for wedding bands</li>
+        </ul>
+      </div>
+      <div class="todo-category">
+        <h3>1–3 Months Before</h3>
+        <ul>
+          <li><input type="checkbox"> Apply for marriage license</li>
+          <li><input type="checkbox"> Final dress fitting</li>
+          <li><input type="checkbox"> Create seating chart</li>
+          <li><input type="checkbox"> Confirm vendors & timeline</li>
+          <li><input type="checkbox"> Pack for honeymoon</li>
+        </ul>
+      </div>
+      <div class="todo-category">
+        <h3>Wedding Day</h3>
+        <ul>
+          <li><input type="checkbox"> Eat a good breakfast!</li>
+          <li><input type="checkbox"> Stay calm and enjoy your day</li>
+          <li><input type="checkbox"> Bring rings & vows</li>
+          <li><input type="checkbox"> Get ready with bridal party</li>
+          <li><input type="checkbox"> Smile and make memories!</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  
+  <section class="calendar-section">
+    <h2>Wedding Calendar & Reminders</h2>
+    <div class="calendar-container">
+      <input type="date" id="event-date">
+      <input type="text" id="event-description" placeholder="Add event (e.g., Final dress fitting)">
+      <button onclick="addEvent()">Add Reminder</button>
+    </div>
+    <ul id="event-list"></ul>
+  </section>
+  
+
+  
+ </div>
+ <!-- Footer -->
+ <footer>
+  <div class="footer-container">
+    <div class="footer-logo">
+      <h2>ADJAA</h2>
+    </div>
+    <div class="social-icons">
+      <a href="#"><i class="fa fa-facebook-official"></i></a>
+      <a href="#"><i class="fa fa-instagram"></i></a>
+      <a href="#"><i class="fa fa-twitter"></i></a>
+      <a href="#"><i class="fa fa-youtube-play"></i></a>
+      <a href="#"><i class="fa fa-whatsapp"></i></a>
+    </div>
+    <div class="footer-text">
+      Copyright 2025. All rights reserved. Made with <i class="fa fa-heart" style="color:#D4AF37;"></i> by GOD'SPRINCESS
+    </div>
+  </div>
+</footer>
+
+  <script src="planner.js"></script>
+</body>
+</html>

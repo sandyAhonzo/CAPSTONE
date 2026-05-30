@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: url("Assets/header5.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* ---------- Wrapper ---------- */
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    background: rgba(39, 39, 39, 0.5);
+    flex-direction: column;
+    padding-top: 100px;
+}
+
+/* ---------- Navbar ---------- */
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+    padding: 0 30px;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+.nav-menu-btn {
+    display: block;
+    color: white;
+    font-size: 28px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.nav-logo {
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+    margin-right: auto;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu ul li .link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding-bottom: 5px;
+    transition: all 0.3s ease;
+}
+
+.link:hover .link.active {
+    border-bottom: 2px solid #fff;
+}
+
+/* Section 1: Introduction with Slider (Side-by-Side Layout) */
+.intro-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 60px;
+    margin-top: 300px; 
+}
+
+.intro-container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px; /* Limit the width for larger screens */
+    gap: 30px;
+}
+
+.intro-text {
+    flex: 1;
+    text-align: center;
+}
+
+.intro-text h2 {
+    font-size: 28px;
+    color: #046D5D;
+    margin-bottom: 20px;
+}
+
+.intro-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 auto;
+    max-width: 600px; /* Limit the width of the text */
+}
+
+.intro-slider {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.slideshow-container {
+    position: relative;
+    width: 100%;
+    height: 500px; /* Increase height to show the entire image */
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%; /* Ensure image fills the container height */
+    object-fit: cover; /* Crop the image proportionally to fill the container */
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.fade {
+    animation: fade 4s infinite;
+}
+
+@keyframes fade {
+    0%, 20%, 100% {
+        opacity: 0;
+    }
+    10%, 30%, 50%, 70%, 90% {
+        opacity: 1;
+    }
+}
+
+/* Style for the images in the slideshow */
+.slideshow-container img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- Ethnicity and Subgroup Section ---------- */
+.dowry-section {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px 30px;
+    border-radius: 15px;
+    max-width: 800px;
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    margin: 20px auto;
+}
+
+.dowry-section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.dowry-section select {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    color: #333;
+    transition: 0.3s ease;
+}
+
+.dowry-section select:focus {
+    border-color: #ffc107;
+    outline: none;
+}
+
+#items-list {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+#items-list li {
+    font-size: 16px;
+    margin: 10px 0;
+    color: #333;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 30px 20px 10px;
+    margin-top: 40px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.footer-logo p {
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 15px;
+    font-size: 14px;
+    color: #ccc;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 20px;
+}

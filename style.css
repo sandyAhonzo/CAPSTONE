@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: url("Assets/header5.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* ---------- Wrapper ---------- */
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: rgba(39, 39, 39, 0.5);
+    flex-direction: column;
+    padding-top: 100px;
+}
+
+/* ---------- Navbar ---------- */
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+    padding: 0 30px;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+.nav-menu-btn {
+    display: block;
+    color: white;
+    font-size: 28px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.nav-logo {
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+    margin-right: auto;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu ul li .link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding-bottom: 5px;
+    transition: all 0.3s ease;
+}
+
+.link:hover,
+.link.active {
+    border-bottom: 2px solid #fff;
+}
+
+.nav-button .btn {
+    padding: 8px 20px;
+    border: none;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.nav-button .btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+#registerBtn {
+    margin-left: 10px;
+}
+
+/* ---------- Form Styling ---------- */
+.form-box {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px 30px;
+    border-radius: 15px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    margin-top: 30px;
+}
+
+.register-container .top {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.register-container .top span {
+    font-size: 14px;
+}
+
+.register-container header {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px 40px 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.input-box i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #333;
+}
+
+.two-form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.two-form .input-box {
+    flex: 1;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 30px 20px 10px;
+    margin-top: 40px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.footer-logo p {
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+}
+
+.footer-download p,
+.footer-social p {
+    margin-bottom: 10px;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.footer-download a,
+.footer-social a {
+    color: white;
+    font-size: 24px;
+    margin: 0 6px;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.footer-download a:hover,
+.footer-social a:hover {
+    color: #ffdd57;
+    transform: scale(1.2);
+}
+
+.footer-social {
+    text-align: right;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 15px;
+    font-size: 14px;
+    color: #ccc;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 20px;
+}
+
+/* ---------- Responsive Layout ---------- */
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+    }
+
+    .nav-menu-btn {
+        display: block;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .wrapper {
+        padding-top: 120px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-social {
+        text-align: center;
+    }
+}
